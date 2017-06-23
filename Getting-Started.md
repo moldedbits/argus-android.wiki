@@ -69,3 +69,5 @@ After that register `ArgusActivity` in your application's manifest file. Is it n
 
 Rest of the code is self explanatory. This will give you a login screen like this
 ![Simple Login with Argus](https://i.imgur.com/rGHFs8w.png)
+
+You can find above code in [email-login-sample](https://github.com/moldedbits/argus-android/tree/dev/email-login-sample) in `Argus` github repo.
