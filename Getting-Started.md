@@ -1,3 +1,4 @@
+## Creating a simple login screen
 Here is how you can quickly create a simple email-password based login screen with Argus.
 First step is to start configuring Argus. Best place to do it is in your Application class.
 
@@ -12,15 +13,15 @@ ArgusTheme argusTheme = new ArgusTheme.Builder()
                 .build();
 
 new Argus.Builder()
-                // using default storage, don't want to do anything fancy here
-                .argusStorage(new DefaultArgusStorage(getApplicationContext()))
-                // this is the screen which should open after login is successfully completed
-                .nextScreenProvider(new SimpleNextScreenProvider(HomeActivity.class))
-                // we only want to implement login screen
-                .loginProviders(loginProviders)
-                // set custom theme
-                .theme(argusTheme)
-                .build();
+         // using default storage, don't want to do anything fancy here
+         .argusStorage(new DefaultArgusStorage(getApplicationContext()))
+         // this is the screen which should open after login is successfully completed
+         .nextScreenProvider(new SimpleNextScreenProvider(HomeActivity.class))
+         // we only want to implement login screen
+         .loginProviders(loginProviders)
+         // set custom theme
+         .theme(argusTheme)
+         .build();
 ```
 
 `Argus` works with providers for features like Login/Signup/ForgotPassword. These `Providers` take care of all flow and functionality of the feature they are responsible for. Argus comes with builtin providers that are sufficient for most of the use cases, however, if those providers aren't enough for you, you can create your own custom provider. We will do a separate guide on how to create your own custom provider later.
@@ -67,4 +68,4 @@ After that register `ArgusActivity` in your application's manifest file. Is it n
 ```
 
 Rest of the code is self explanatory. This will give you a login screen like this
-![Simple Login with Argus](https://ibb.co/cOk2f5)
+![Simple Login with Argus](https://i.imgur.com/rGHFs8w.png)
